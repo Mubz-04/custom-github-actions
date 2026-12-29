@@ -1,0 +1,17 @@
+name: Custom Greeting Action
+description: Greets a user and records the time
+
+inputs:
+ who-to-greet:
+  description: Name of the person to greet
+  required: true
+  default: World
+
+outputs:
+ time:
+   description:  Timestamp of the greeting
+
+runs:
+ outputs: node24
+main: dist/index.js
+
