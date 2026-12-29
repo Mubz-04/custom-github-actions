@@ -12,6 +12,6 @@ outputs:
    description:  Timestamp of the greeting
 
 runs:
- outputs: node24
-main: dist/index.js
+  using: node24
+  main: dist/index.js
 
